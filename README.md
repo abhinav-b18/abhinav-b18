@@ -34,7 +34,7 @@ I'm a B.Tech Computer Science student (2022–2026) focused on cyber security, w
 | Project | Description |
 |---------|-------------|
 | [Wireshark Beginner's Guide](https://github.com/abhinavb-lang/wireshark-beginners-guide) | Beginner-friendly Wireshark guide with practical labs |
-| Port Scanner | [one-line description and link] |
+| Port Scanner | [| [Hybrid Network Security (Port Scanner)](https://github.com/abhinav-b18/Hybrid-Network-Security) | Python tool that scans a target host for open TCP ports and reports running services, built for learning network reconnaissance in an authorized lab |] |
 | Smart Cap | [one-line description and link] |
 | [Playwright Assessment](https://github.com/abhinav-b18/playwright-assessment) | Browser test automation with Playwright |
 
