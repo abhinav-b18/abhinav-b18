@@ -46,7 +46,7 @@ A Kali Linux environment running Splunk Enterprise, where I practice packet anal
 
 - TCP/IP and packet analysis
 - Writing SIEM searches and alerts in Splunk
-- [Certifications you are working on]
+- [ Google Cybersecurity Professional Certificate | AI-Powered Cybersecurity Specialization ]
 
 ## Let's Connect
 
